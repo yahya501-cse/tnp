@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body{font-family: 'Times New Roman' Times, serif; margin: 10;}
+        header{ background:rgb(6, 46, 46);color:rgb(251, 250, 252); padding: 15px;text-align: center;}
+        nav ul{display: flex; list-style-type: style bull; justify-content: center;color:rgb(251, 250, 252);}
+        nav li{margin: 20px;padding: 5px;}
+        nav a{color: rgb(240, 234, 234);text-decoration: none;}
+        .container{display: flex flex-wrap wrap; padding:5px}
+        .card{ flex:  30px; margin: 20px; padding: 20px; border: 5px double #640101; border-radius: 80px;}
+        footer{background: rgb(6, 46, 46); color: white; text-align: center; padding: 1px; position: fixed; width: 100%; bottom: 0;}
+        @media (max-width: 600px) {
+            nav ul{ flex-direction: column;
+                    align-items: center;
+         }
+         nav li{ margin: 10px 0;
+                 align-items: center;}
+        .card{ flex:1 1 100%;
+               max-width: 100%;
+        }
+    }
+        @media (min-width: 601px) and (max-width: 1024px) {
+            .card{ flex: 1 1 45%;
+                   max-width: 45%;
+            }
+            
+        }
+        @media (min-width: 1025px) {
+            .card{ flex: 1 1 22%;
+                   max-width: 22%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="head"></div>
+          <div><h1>YAHYA</h1></div>
+           <div>
+            <nav>
+            <ul>
+                <li><a href ="h">About</a></li>
+                <li><a href ="h">Project</a></li>
+                <li><a href ="h">contact</a></li>
+            </ul>
+            </nav>
+          </div>
+    
+        
+    </header>
+    <main>
+        <div class="container">
+            <div class="card"><h2>Project 1</h2><p>Disc</p></div>
+            <div class="card"><h2>Project 2</h2><p>Disc</p></div>
+            <div class="card"><h2>Project 3</h2><p>Disc</p></div>
+            <div class="card"><h2>Project 4</h2><p>Disc</p></div>
+        </div>
+    </main>
+    <footer>
+        <div><span>&copy; yahya pvt ltd</span></div>
+    </footer>
+
+</body>
+</html>
